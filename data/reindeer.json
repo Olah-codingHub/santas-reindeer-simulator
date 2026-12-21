@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Dasher",
+    "age": 6,
+    "ability": {"identifier": "lightning_sprint", "name": "Lightning Sprint", "description": "Temporarily increases speed during a sprint."},
+    "skills": {"speed": 92, "strength": 65, "stamina": 72, "agility": 88, "intelligence": 55, "focus": 76, "navigation": 58, "teamwork": 64, "confidence": 82, "morale": 76},
+    "personality": {"confidence": 82, "discipline": 68, "sociability": 62}
+  },
+  {
+    "name": "Dancer",
+    "age": 7,
+    "ability": {"identifier": "agile_movement", "name": "Agile Movement", "description": "Reduces penalties when manoeuvring through difficult terrain."},
+    "skills": {"speed": 76, "strength": 54, "stamina": 70, "agility": 94, "intelligence": 68, "focus": 82, "navigation": 66, "teamwork": 78, "confidence": 72, "morale": 84},
+    "personality": {"confidence": 72, "discipline": 78, "sociability": 86}
+  },
+  {
+    "name": "Prancer",
+    "age": 6,
+    "ability": {"identifier": "showmanship", "name": "Showmanship", "description": "Raises confidence and morale during public performances."},
+    "skills": {"speed": 70, "strength": 62, "stamina": 68, "agility": 82, "intelligence": 72, "focus": 74, "navigation": 60, "teamwork": 72, "confidence": 91, "morale": 90},
+    "personality": {"confidence": 94, "discipline": 62, "sociability": 90}
+  },
+  {
+    "name": "Vixen",
+    "age": 5,
+    "ability": {"identifier": "quick_thinking", "name": "Quick Thinking", "description": "Provides an advantage when reacting to unexpected obstacles."},
+    "skills": {"speed": 78, "strength": 58, "stamina": 72, "agility": 84, "intelligence": 92, "focus": 86, "navigation": 78, "teamwork": 70, "confidence": 74, "morale": 72},
+    "personality": {"confidence": 76, "discipline": 84, "sociability": 74}
+  },
+  {
+    "name": "Comet",
+    "age": 7,
+    "ability": {"identifier": "power_surge", "name": "Power Surge", "description": "Temporarily increases strength for demanding efforts."},
+    "skills": {"speed": 74, "strength": 94, "stamina": 82, "agility": 62, "intelligence": 64, "focus": 78, "navigation": 58, "teamwork": 76, "confidence": 80, "morale": 74},
+    "personality": {"confidence": 80, "discipline": 82, "sociability": 68}
+  },
+  {
+    "name": "Cupid",
+    "age": 6,
+    "ability": {"identifier": "team_spirit", "name": "Team Spirit", "description": "Improves the cohesion and morale of nearby teammates."},
+    "skills": {"speed": 68, "strength": 56, "stamina": 76, "agility": 74, "intelligence": 78, "focus": 76, "navigation": 70, "teamwork": 95, "confidence": 78, "morale": 92},
+    "personality": {"confidence": 78, "discipline": 76, "sociability": 96}
+  },
+  {
+    "name": "Donner",
+    "age": 8,
+    "ability": {"identifier": "iron_endurance", "name": "Iron Endurance", "description": "Reduces stamina loss during prolonged activity."},
+    "skills": {"speed": 66, "strength": 86, "stamina": 96, "agility": 58, "intelligence": 66, "focus": 82, "navigation": 62, "teamwork": 78, "confidence": 76, "morale": 74},
+    "personality": {"confidence": 76, "discipline": 94, "sociability": 66}
+  },
+  {
+    "name": "Blitzen",
+    "age": 6,
+    "ability": {"identifier": "thunder_acceleration", "name": "Thunder Acceleration", "description": "Provides a burst of acceleration at the start of a challenge."},
+    "skills": {"speed": 88, "strength": 74, "stamina": 72, "agility": 80, "intelligence": 62, "focus": 72, "navigation": 56, "teamwork": 68, "confidence": 86, "morale": 78},
+    "personality": {"confidence": 88, "discipline": 66, "sociability": 70}
+  },
+  {
+    "name": "Rudolph",
+    "age": 5,
+    "ability": {"identifier": "red_nose_navigation", "name": "Red Nose Navigation", "description": "Improves visibility and navigation in poor weather."},
+    "skills": {"speed": 72, "strength": 60, "stamina": 78, "agility": 76, "intelligence": 86, "focus": 90, "navigation": 98, "teamwork": 88, "confidence": 70, "morale": 86},
+    "personality": {"confidence": 72, "discipline": 88, "sociability": 82}
+  }
+]

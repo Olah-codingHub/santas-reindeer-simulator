@@ -27,7 +27,7 @@ class SkillAttributes(BoundedScores):
     _score_fields: ClassVar[frozenset[str]] = frozenset({
         "speed", "strength", "stamina", "agility",
         "intelligence", "focus", "navigation",
-        "teamwork", "confidence", "morale"
+        "teamwork", "morale"
     })
 
     speed: int = 50
